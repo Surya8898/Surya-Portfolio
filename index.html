@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Surya Ranganathan — QA & Manual Testing Freelancer</title>
+  <meta name="description" content="Surya Ranganathan — Manual QA Engineer. Manual testing, API testing, test planning, defect tracking. Available for freelance projects." />
+  <link rel="icon" href="data:," />
+  <!-- Basic styles: change --accent-color to customize -->
+  <style>
+    :root{
+      --accent-color: #0b7285; /* change to navy or teal */
+      --bg: #ffffff;
+      --muted: #586069;
+      --max-width: 980px;
+      --radius: 10px;
+      --card-bg: #fbfbfb;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Segoe UI Mono", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      font-family: var(--sans);
+      background: linear-gradient(180deg,#f6f8fa,white);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px 16px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:20px;
+    }
+    .avatar{
+      min-width:96px;
+      min-height:96px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent-color),#2b8a9c);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:32px;
+      box-shadow:0 6px 18px rgba(11,114,133,0.08);
+    }
+    .intro{
+      flex:1;
+    }
+    .name{
+      font-size:20px;
+      font-weight:700;
+      margin:0;
+    }
+    .role{
+      margin:6px 0 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .cta{
+      margin-top:12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:10px 14px;
+      border-radius:8px;
+      border:1px solid transparent;
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+    }
+    .btn-primary{
+      background:var(--accent-color);
+      color:white;
+      border-color:rgba(0,0,0,0.02);
+      box-shadow:0 6px 16px rgba(11,114,133,0.08);
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--accent-color);
+      border:1px solid rgba(11,114,133,0.12);
+    }
+
+    main{
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:24px;
+      align-items:start;
+      margin-top:8px;
+    }
+
+    /* Left / main column */
+    .card{
+      background:var(--card-bg);
+      padding:18px;
+      border-radius:var(--radius);
+      box-shadow:0 6px 18px rgba(10,10,10,0.03);
+    }
+
+    h2{
+      margin:0 0 12px 0;
+      font-size:16px;
+    }
+    p.lead{
+      margin:0 0 12px 0;
+      color:#2d3748;
+    }
+
+    .skills-grid{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .skill{
+      background:white;
+      border-radius:8px;
+      padding:8px 10px;
+      font-weight:600;
+      font-size:13px;
+      border:1px solid rgba(0,0,0,0.04);
+    }
+
+    /* Projects */
+    .project{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      margin-bottom:12px;
+    }
+    .project .meta{
+      font-size:13px;
+      color:var(--muted);
+      margin-bottom:6px;
+    }
+    .pill{
+      display:inline-block;
+      padding:6px 8px;
+      border-radius:999px;
+      font-size:12px;
+      border:1px solid rgba(0,0,0,0.04);
+      background:white;
+      margin-right:8px;
+    }
+
+    /* Right column / sidebar */
+    aside .card { margin-bottom:16px; }
+
+    .service{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      margin-bottom:10px;
+    }
+
+    footer{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    /* Responsive */
+    @media (max-width:980px){
+      main{ grid-template-columns: 1fr; }
+      aside{ order:2; }
+    }
+
+    /* subtle list */
+    ul.clean{
+      padding-left:16px;
+      margin:8px 0;
+    }
+
+    .contact-row{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      font-weight:600;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .small{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    /* highlight box for methodology */
+    .method{
+      background:linear-gradient(180deg, rgba(11,114,133,0.03), transparent);
+      border:1px solid rgba(11,114,133,0.06);
+      padding:12px;
+      border-radius:8px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="avatar" aria-hidden="true">SR</div>
+
+      <div class="intro">
+        <h1 class="name">Surya Ranganathan</h1>
+        <div class="role">Manual QA Engineer • API Testing • Test Planning — Available for Freelance Projects</div>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:surya.rangs.8@gmail.com">Hire me — Email</a>
+          <a class="btn btn-ghost" id="download-resume" href="#" onclick="openResume()">Download Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Left / main -->
+      <section aria-label="About and Projects">
+        <div class="card" id="about">
+          <h2>About</h2>
+          <p class="lead">I’m a dedicated Software Test Engineer with 5+ years of experience specializing in <strong>manual testing</strong>, API validation, test planning, and defect management. I’ve worked across HRM, eCommerce, healthcare and manufacturing domains, delivering clear test documentation and actionable defect reports to speed up releases.</p>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+            <div style="flex:1;min-width:220px">
+              <h3 style="font-size:14px;margin-bottom:8px">Core Manual Testing Skills</h3>
+              <div class="skills-grid">
+                <span class="skill">Test Case Design</span>
+                <span class="skill">Test Execution</span>
+                <span class="skill">Defect Reporting (JIRA/ALM)</span>
+                <span class="skill">Regression & Sanity</span>
+                <span class="skill">RTM / Traceability</span>
+                <span class="skill">Cross-browser Testing</span>
+                <span class="skill">UAT Support</span>
+                <span class="skill">Scenario & Black-box Testing</span>
+              </div>
+            </div>
+
+            <div style="flex:1;min-width:220px">
+              <h3 style="font-size:14px;margin-bottom:8px">Tools & Tech</h3>
+              <div class="skills-grid">
+                <span class="skill">Postman (API)</span>
+                <span class="skill">SQL (DB Validation)</span>
+                <span class="skill">JIRA, Zephyr, qTest</span>
+                <span class="skill">Selenium (basic)</span>
+                <span class="skill">Git / TFS</span>
+                <span class="skill">Test Documentation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px" id="projects">
+          <h2>Featured Projects (Selected)</h2>
+
+          <!-- Project 1 -->
+          <div class="project">
+            <div style="flex:1">
+              <div class="meta"><strong>RheinBrücke IT Consulting Pvt Ltd</strong> • Dec 2024 – Jun 2025</div>
+              <div style="font-weight:700;margin-bottom:6px">Manufacturing Web App — Manual QA Lead</div>
+              <div class="small">
+                Performed end-to-end manual testing (functional, regression, integration, system & UAT) for manufacturing modules (inventory, production, procurement). Logged and triaged defects in JIRA, executed API checks via Postman and validated data integrity with SQL.
+              </div>
+
+              <ul class="clean">
+                <li>Designed 200+ comprehensive test cases and RTMs for core modules.</li>
+                <li>Executed smoke/sanity checks across environments to speed builds validation.</li>
+                <li>Collaborated in Agile ceremonies; created test execution reports for stakeholders.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project">
+            <div style="flex:1">
+              <div class="meta"><strong>RR Donnelley Go Creative</strong> • Mar 2021 – Dec 2024</div>
+              <div style="font-weight:700;margin-bottom:6px">HRM & Employee Rewards — Manual & Regression Testing</div>
+              <div class="small">
+                Conducted manual testing across HR modules; designed test plans, executed regression cycles, and built select Selenium automation for frequent regression builds.
+              </div>
+              <ul class="clean">
+                <li>Prepared test dashboards and defect metrics for release reviews.</li>
+                <li>Mentored junior QA members on test methodology and defect reporting.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project">
+            <div style="flex:1">
+              <div class="meta"><strong>Novac Technology Solutions (Shriram Group)</strong> • Dec 2018 – Jan 2020</div>
+              <div style="font-weight:700;margin-bottom:6px">eCommerce & Dealer Management Portal — Functional Testing</div>
+              <div class="small">
+                Created and executed manual test scripts for an online vehicle sales portal — verified workflows, scheduled auctions, and integrated database checks.
+              </div>
+              <ul class="clean">
+                <li>Performed integration & database testing, documented defects and ensured closure.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="card" style="margin-top:16px" id="approach">
+          <h2>My Testing Approach</h2>
+          <div class="method">
+            <p style="margin:0 0 8px"><strong>Simple, repeatable, reliable.</strong> I start with requirement analysis, create RTMs and test cases, execute manual tests across environments, validate APIs with Postman, run SQL checks for backend verification, and deliver clear defect reports with reproduction steps and severity classification.</p>
+            <p style="margin:0" class="small">Result: faster triage, fewer production defects, and clearer QA artifacts for your team.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right / sidebar -->
+      <aside aria-label="Sidebar">
+        <div class="card" id="services">
+          <h2>Services I Offer (Freelance)</h2>
+          <div class="service">
+            <div style="flex:1">
+              <div class="pill">Manual Testing</div>
+              <div class="small">Functional, regression, UAT, system testing for web & mobile.</div>
+            </div>
+          </div>
+
+          <div class="service">
+            <div style="flex:1">
+              <div class="pill">API Testing</div>
+              <div class="small">Postman-based endpoint validation, error handling, data checks.</div>
+            </div>
+          </div>
+
+          <div class="service">
+            <div style="flex:1">
+              <div class="pill">Test Documentation</div>
+              <div class="small">Test plans, test cases, RTMs, test execution reports.</div>
+            </div>
+          </div>
+
+          <div class="service">
+            <div style="flex:1">
+              <div class="pill">Bug Triage & Reporting</div>
+              <div class="small">JIRA/ALM bug reports with clear steps, severity & impact.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="tech">
+          <h2>Tech Snapshot</h2>
+          <div style="font-size:14px;margin-bottom:8px"><strong>Languages & Tools</strong></div>
+          <div class="small">
+            Postman • SQL • JIRA • ALM • Zephyr • qTest • Selenium WebDriver (Java) • Git/TFS • Playwright (familiar)
+          </div>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid rgba(0,0,0,0.04)">
+
+          <h3 style="font-size:14px;margin-bottom:8px">Availability</h3>
+          <div class="small">Open for short-term contracts and long-term freelance QA engagements. Timezone: IST (Asia/Kolkata)</div>
+        </div>
+
+        <div class="card" id="contact">
+          <h2>Contact</h2>
+          <div class="contact-row"><strong>Email:</strong>&nbsp; <a href="mailto:surya.rangs.8@gmail.com">surya.rangs.8@gmail.com</a></div>
+          <div class="contact-row" style="margin-top:8px"><strong>Phone:</strong>&nbsp; +91 97894 64073</div>
+          <div style="margin-top:12px" class="small">Replace the links below with your profiles (LinkedIn / Upwork / Freelancer):</div>
+          <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+         <a class="btn btn-ghost" href="https://www.linkedin.com/in/surya-ranganathan-807718169" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="small">© <span id="year"></span> Surya Ranganathan — Manual QA Engineer</div>
+      <div class="small">Based in Chennai, India • Open to remote freelance work</div>
+    </footer>
+  </div>
+
+  <script>
+    // Small interactive helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openResume(){
+      // Replace the URL below with the public URL where you host your resume (PDF or DOCX)
+      const resumeUrl = "https://docs.google.com/document/d/1V5CbbPpOCeatcWAJt-xi1J56hIlqTTLx/edit?usp=drive_link&ouid=111971997595746591071&rtpof=true&sd=true";
+      if(!resumeUrl || resumeUrl.includes("REPLACE_WITH")){
+        alert("Please replace the placeholder resume URL in the HTML (open index.html and update openResume()) with the public URL to your resume.");
+        return false;
+      }
+      window.open(resumeUrl, "_blank");
+    }
+  </script>
+</body>
+</html>
